@@ -17,9 +17,11 @@ The ideas behind challenges are:</br>
 * Bypass captchas that are shown after specific number of wrong tries from a specific IP (Website is behind WAF)
 
 # Quick Start Using Docker
+**Warning:** this app is intentionally vulnerable. It is for local training only and must not be exposed to a network.
+
 **Using docker hub (Quickest):**
 1. To access the challenges, you need <a href="https://docs.docker.com/install">docker</a> installed.</br>
-2. Run this command to pull and run the image from docker hub:</br>`sudo docker run -d -p 9002:80 moeinfatehi/captcha_logical_bypass_scenarios`
+2. Run this command to pull and run the image from docker hub:</br>`sudo docker run -d -p 127.0.0.1:9002:80 moeinfatehi/captcha_logical_bypass_scenarios`
 3. Access the challenges with this URL: <a href="http://localhost:9002">http://localhost:9002</a>
 
 
